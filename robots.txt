@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://artemida-stay.github.io/sitemap.xml
