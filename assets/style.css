@@ -130,7 +130,7 @@ details p {margin-top:.65rem}
 .booking {display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:auto}
 .booking .button {border:1px solid;padding-inline:.6rem;min-height:52px;font-weight:660;font-size:1.08rem;letter-spacing:-.025em;gap:8px}
 .booking .airbnb {color:#c53447;border-color:#db6b76}
-.airbnb .icon {width:25px;height:25px}
+.booking .icon {width:25px;height:25px}
 .booking .booking-com {background:#07396d;border-color:#07396d;color:#fff}
 .perks {margin-top:clamp(55px,5.5vw,97px);padding-block:3rem 3.8rem;border-block:1px solid var(--line);text-align:center}
 .perks h3 {font-size:clamp(1.75rem,2.2vw,2.35rem)}
@@ -387,7 +387,8 @@ details p {margin-top:.65rem}
   .hero-inside {padding-top:246px;min-height:648px}
   .jump-links a {font-size:clamp(.75rem,3.49vw,.82rem)}
   .ornament:before,.ornament:after {display:none}
-  .booking .button {font-size:.93rem}
+  .booking .button {font-size:.93rem;padding-inline:.35rem;gap:5px}
+  .booking .icon {width:22px;height:22px}
   .travel li {gap:.6rem;font-size:.86rem}
   .viewer-index {font-size:.8rem}
 }
